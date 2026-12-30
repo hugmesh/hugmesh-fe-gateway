@@ -251,6 +251,7 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: .
+          platforms: linux/amd64,linux/arm64
           push: false
           build-args: |
             GATEWAY_IMAGE=${{ env.GATEWAY_IMAGE }}
@@ -304,6 +305,7 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: .
+          platforms: linux/amd64,linux/arm64
           push: true
           build-args: |
             GATEWAY_IMAGE=${{ env.GATEWAY_IMAGE }}
